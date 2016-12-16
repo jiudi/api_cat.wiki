@@ -4,7 +4,7 @@
 - 蜜蜂对接用户信息接口
 
 **请求URL：** 
-- ` http://116.62.38.251:81/api/bee_user_info/post `
+- ` http://biphp.jucaicat.net/api/bee_user_info/post `
 
 **请求方式：**
 - POST 
